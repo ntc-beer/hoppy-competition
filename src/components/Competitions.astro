@@ -1,17 +1,32 @@
 ---
 import { getCollection } from "astro:content";
 
-const competitions = await getCollection("competitions");
-let comps = competitions.sort(
-  (a, b) => new Date(a.data.openDate) - new Date(b.data.openDate),
-);
+const allCompetitions = await getCollection("competitions");
+
+// Sort competitions: upcoming ones first (by close date), then past ones
+const competitions = allCompetitions.sort((a, b) => {
+  const closeDateA = new Date(a.data.closeDate);
+  const closeDateB = new Date(b.data.closeDate);
+  const now = new Date();
+
+  const isPastA = closeDateA < now;
+  const isPastB = closeDateB < now;
+
+  // If one is past and one is upcoming, upcoming comes first
+  if (isPastA !== isPastB) {
+    return isPastA ? 1 : -1;
+  }
+
+  // Both upcoming or both past: sort by date (ascending for upcoming, can keep ascending for past too)
+  return closeDateA.getTime() - closeDateB.getTime();
+});
 ---
 
 <div class="max-w-5xl mx-auto p-4">
   <h1 class="mb-5 text-2xl font-bold text-club-header">Competitions</h1>
   <ul class="grid w-full justify-between gap-2 md:grid-cols-2">
     {
-      comps.map((competition) => (
+      competitions.map((competition) => (
         <a
           href={`${competition.data.infoLink}`}
           target="_blank"

@@ -1,28 +1,6 @@
 {
   "competitions": [
     {
-      "name": "Bracket Challenge",
-      "openDate":"March 3, 2026",
-      "closeDate":"April 13, 2026",
-      "awardsDate":"TBD",
-      "location":"TBD",
-      "description":"Two styles enter, one style leaves! The Bracket Challenge is a head-to-head competition where beers go up against each other in a knockout format until a champion is crowned.",
-      "club":"Horsemen of the Hopocalypse",
-      "infoLink":"https://brewingcompetitions.com/ntc/",
-      "image":"/images/bracketchallenge.jpg"
-    },
-    {
-      "name":"Spirit of '76",
-      "openDate":"April 25, 2026",
-      "closeDate":"May 8, 2026",
-      "awardsDate":"July 11, 2026",
-      "location":"TBD",
-      "description":"Celebrate American brewing heritage with the Spirit of '76 competition, focusing on traditional <em>American</em> beer styles that embody the pioneering spirit of 1776.",
-      "club":"Horsemen of the Hopocalypse",
-      "infoLink":"https://www.facebook.com/groups/1261488647707658",
-      "image":"/images/spiritof76.jpg"
-    },
-    {
     "name":"Ozapft is!",
     "openDate":"August 1, 2026",
     "closeDate":"August 14, 2026",
@@ -65,6 +43,28 @@
     "club":"Horsemen of the Hopocalypse",
     "infoLink":"https://www.facebook.com/groups/440330594443377",
     "image":"/images/santabee.jpg"
+    },
+        {
+      "name": "Bracket Challenge",
+      "openDate":"March 3, 2026",
+      "closeDate":"April 13, 2026",
+      "awardsDate":"TBD",
+      "location":"TBD",
+      "description":"Two styles enter, one style leaves! The Bracket Challenge is a head-to-head competition where beers go up against each other in a knockout format until a champion is crowned.",
+      "club":"Horsemen of the Hopocalypse",
+      "infoLink":"https://brewingcompetitions.com/ntc/",
+      "image":"/images/bracketchallenge.jpg"
+    },
+    {
+      "name":"Spirit of '76",
+      "openDate":"April 25, 2026",
+      "closeDate":"May 8, 2026",
+      "awardsDate":"July 11, 2026",
+      "location":"TBD",
+      "description":"Celebrate American brewing heritage with the Spirit of '76 competition, focusing on traditional <em>American</em> beer styles that embody the pioneering spirit of 1776.",
+      "club":"Horsemen of the Hopocalypse",
+      "infoLink":"https://www.facebook.com/groups/1261488647707658",
+      "image":"/images/spiritof76.jpg"
     }
   ]
 }
