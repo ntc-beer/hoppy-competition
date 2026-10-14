@@ -13,5 +13,8 @@
     "astro": "^7.0.3",
     "flowbite": "^4.0.1",
     "tailwindcss": "^4.1.18"
+  },
+  "allowScripts": {
+    "fsevents@2.3.3": true
   }
 }
